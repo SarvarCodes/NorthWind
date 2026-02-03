@@ -1,0 +1,18 @@
+1. Markdown tili qanday til?
+2. Markdown fayl turi qanday?
+3. .md faylida sarlavha qanday yoziladi?
+4. HTML dan MD ni farqi nimada?
+5. Link qandya MDda?
+6. Image/Giflar qanday MDda?
+
+1. switchda case nima vazifani bajaradi?
+2. break tashlab ketsam nima bo'ladi?
+3. If dan switchni farqi nimada?
+4. default qismi switchda yozilmasa nima bo'ladi?
+
+1. While loop nima? 
+2. Tsiklning vazifasi nima?
+3. Infitive loop nima?
+4. While da tugash holati yuzaga keltirish deganda nimani tushunasiz?
+5. While ichida if/switch ishlatish to'g'rimi?
+6. While sintaksis qanday?
